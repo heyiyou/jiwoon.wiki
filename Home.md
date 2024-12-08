@@ -1,10 +1,9 @@
-Welcome to the jiwoon wiki!
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>김지운의 포트폴리오</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -39,21 +38,24 @@ Welcome to the jiwoon wiki!
 </head>
 <body>
     <header>
-        <h1>Welcome to My Portfolio</h1>
-        <p>Here are some of my projects and works!</p>
+        <h1>김지운의 포트폴리오</h1>
+        <p>저의 프로젝트와 작업물을 소개합니다!</p>
     </header>
     <div class="container">
         <div class="project">
-            <h3>Project 1: Example App</h3>
-            <p>Description: A simple web application built with HTML, CSS, and JavaScript.</p>
-            <a href="https://github.com/yourusername/example-app" target="_blank">View on GitHub</a>
+            <h3>프로젝트 1: 라이브 트래킹 시스템</h3>
+            <p>설명: 고등학교 시절 C 언어를 활용하여 제작한 라인트레이스 로봇 대회 작품입니다.</p>
+            <a href="https://github.com/yourusername/line-tracking-system" target="_blank">GitHub에서 보기</a>
         </div>
         <div class="project">
-            <h3>Project 2: Java Basics</h3>
-            <p>Description: A basic Java program to demonstrate object-oriented programming.</p>
-            <a href="https://github.com/yourusername/java-basics" target="_blank">View on GitHub</a>
+            <h3>프로젝트 2: Java 학습 게임</h3>
+            <p>설명: Java 프로그래밍의 기초를 학습하고 응용할 수 있도록 설계된 게임입니다.</p>
+            <a href="https://github.com/yourusername/java-learning-game" target="_blank">GitHub에서 보기</a>
+        </div>
+        <div class="project">
+            <h3>자기소개</h3>
+            <p>저는 김지운입니다. 현재 IT 분야에서의 커리어를 준비 중이며, 다양한 프로그래밍 언어와 도구를 배우며 성장하고 있습니다.</p>
         </div>
     </div>
 </body>
 </html>
-
